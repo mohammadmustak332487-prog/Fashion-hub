@@ -15,6 +15,7 @@ import path from "path";
 
 const { Pool } = pg;
 const app = express();
+app.set("trust proxy", 1);
 const uploadDir = path.join(process.cwd(), "uploads");
 
 if (!fs.existsSync(uploadDir)) {
